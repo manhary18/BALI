@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "area_name": "Kuta & Seminyak , Nearby",
+        "slug": "area_1"
+    },
+    {
+        "id": 2,
+        "area_name": "Nusa Dua & Tanjung Benoa",
+        "slug": "area_2"
+    },
+    {
+        "id": 3,
+        "area_name": "Ubud ",
+        "slug": "area_3"
+    },
+    {
+        "id": 4,
+        "area_name": "Uluwatu",
+        "slug": "others"
+    }
+]

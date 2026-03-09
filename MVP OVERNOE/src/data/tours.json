@@ -1,0 +1,56 @@
+[
+    {
+        "id": 56,
+        "title": "FD Kintamani + Ubud Palace + Art Colonies + Coffee Plantation",
+        "description": "<p>Pick up at 0800 - 0900 hrs from the hotel's lobby.<\/p>",
+        "tour_type": "FD",
+        "comfortable_footwear": 1,
+        "heart_disease": 0,
+        "pregnant_women": 0
+    },
+    {
+        "id": 57,
+        "title": "FD Kintamani + Coffee Plantation + Ubud Palace & Art Colonies + Tegenungan Water fall + Tegalalang Rice Terrace",
+        "description": "<p>Pick up at 0800 - 0900 hrs from the hotel's lobby.<\/p>",
+        "tour_type": "FD",
+        "comfortable_footwear": 1,
+        "heart_disease": 0,
+        "pregnant_women": 1
+    },
+    {
+        "id": 88,
+        "title": "Arrival to Bali Airport. Pick up from Airport & drop at hotel for check in at hotel \/ Villa",
+        "description": "<p>After arrival at Bali International Airport, our driver will pick the guest from the airport, and drop them to there hotel, for check in at the hotel \/ villa.<\/p>",
+        "tour_type": "TRANSFERS",
+        "comfortable_footwear": 0,
+        "heart_disease": 0,
+        "pregnant_women": 0
+    },
+    {
+        "id": 90,
+        "title": "Day free for Leisure",
+        "description": "<p>Day free for leisure. You can enjoy the hotel\/ Villa amenities, also you can opt for optional tours in Bali, after discussion with your travel agent or our Bali team, or your driver.<\/p>",
+        "tour_type": "Day Free",
+        "comfortable_footwear": 0,
+        "heart_disease": 0,
+        "pregnant_women": 0
+    },
+    {
+        "id": 112,
+        "title": "FD Nusa Penida West tour (PRIVATE ) - 4 beaches - Kelingking Beach, Angel Bilabong, Broken Bay, Bubu Beach + Complimentary Snorkelling  (If time permits)",
+        "description": "<p>Pick up at 0600 - 0700 hrs, in the morning depending on your hotel location.<\/p>",
+        "tour_type": "TRANSFERS",
+        "comfortable_footwear": 1,
+        "heart_disease": 0,
+        "pregnant_women": 1
+    },
+    {
+        "id": 87,
+        "title": "Check Out &  Airport Drop \/ Departure from Bali",
+        "description": "<p>Check out from the hotel maximum by 1200 hrs or as per the hotel policy.<\/p>",
+        "tour_type": "TRANSFERS",
+        "comfortable_footwear": 0,
+        "heart_disease": 0,
+        "pregnant_women": 0
+    }
+]

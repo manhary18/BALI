@@ -1,0 +1,49 @@
+[
+    {
+        "id": 4,
+        "hotel_name": "Mara River Safari Lodge \u2b50\u2b50\u2b50\u2b50 - Taman Safari Park",
+        "area_id": 3,
+        "star_rating": "4",
+        "description": "<p><strong><em>INCLUSIONS :<\/em><\/strong><\/p><ul><li>Access to Taman Safari Bali<\/li><\/ul>",
+        "rooms": [
+            {
+                "id": 9,
+                "room_name": "Swala Deluxe Room",
+                "room_rate": "2812000"
+            },
+            {
+                "id": 10,
+                "room_name": "Twiga Deluxe Room",
+                "room_rate": "3034000"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "hotel_name": "Swarga Suites Bali Berawa, Canggu \u2b50\u2b50\u2b50\u2b50\u2b50",
+        "area_id": 1,
+        "star_rating": "5",
+        "description": "<p><strong>SPECIAL BENEFIT<\/strong><\/p><ul><li>Welcome drinks upon arrival.<\/li><\/ul>",
+        "rooms": [
+            {
+                "id": 19,
+                "room_name": "Swarga Suite Ocean View",
+                "room_rate": "1635000"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "hotel_name": "The Sun of Granary Resort and Villas Ubud \u2b50\u2b50\u2b50\u2b50",
+        "area_id": 3,
+        "star_rating": "4",
+        "description": "<p><strong><em>Hotel Inclusions:<\/em><\/strong><\/p><ul><li>Signature welcome drink upon arrival<\/li><\/ul>",
+        "rooms": [
+            {
+                "id": 24,
+                "room_name": "Granary Suite || 42 Sqm",
+                "room_rate": "1080000"
+            }
+        ]
+    }
+]
